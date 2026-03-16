@@ -49,18 +49,18 @@ export default function App() {
             <div className="flex flex-col">
               <span className="text-xl font-black tracking-tighter text-slate-900 uppercase leading-none">Infinity</span>
               <span className="text-xs font-bold tracking-[0.2em] text-blue-600 uppercase leading-none mt-1">Car Wash</span>
-              <div className="flex flex-col mt-1 text-[10px] font-bold text-slate-500 leading-tight">
+              <div className="flex flex-col mt-1 text-[10px] font-bold text-slate-900 leading-tight">
                 <span>1050 S Cherry St, Glendale, CO</span>
                 <span>Located next to Infinity Park</span>
               </div>
             </div>
           </div>
           
-          <div className="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+          <div className="hidden md:flex items-center gap-8 text-sm font-bold text-slate-950">
             <span>Features</span>
             <span>Why DIY?</span>
             <span>Pro-Tips</span>
-            <div className="flex items-center gap-1.5 text-blue-600">
+            <div className="flex items-center gap-1.5 text-blue-800">
               <MapPin className="w-4 h-4" /> Glendale, CO
             </div>
           </div>
@@ -103,11 +103,11 @@ export default function App() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col lg:flex-row gap-16 items-center mb-20">
               <div className="lg:w-1/2">
-                <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-900 mb-6 leading-tight">
+                <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 mb-6 leading-tight">
                   HIGH-PERFORMANCE <br />
-                  <span className="text-blue-600">CLEANING POWER</span>
+                  <span className="text-blue-800">CLEANING POWER</span>
                 </h2>
-                <p className="text-slate-800 text-lg sm:text-xl leading-relaxed font-medium">
+                <p className="text-slate-950 text-lg sm:text-xl leading-relaxed font-bold">
                   Our bays aren't just a hose and a bucket. We’ve engineered a multi-stage cleaning system to tackle everything from road grime to brake dust.
                 </p>
               </div>
@@ -144,8 +144,8 @@ export default function App() {
                   <div className="w-12 h-12 rounded-2xl bg-blue-600 flex items-center justify-center text-white mb-6 shadow-lg shadow-blue-100">
                     <feature.icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl font-bold mb-3 text-slate-900">{feature.title}</h3>
-                  <p className="text-slate-800 leading-relaxed font-medium">{feature.desc}</p>
+                  <h3 className="text-xl font-bold mb-3 text-slate-950">{feature.title}</h3>
+                  <p className="text-slate-950 leading-relaxed font-bold">{feature.desc}</p>
                 </div>
               ))}
             </div>
@@ -157,11 +157,11 @@ export default function App() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
               <div className="flex-1 order-2 lg:order-1">
-                <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-900 mb-8 leading-tight">
+                <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 mb-8 leading-tight">
                   WHY CHOOSE <br />
-                  <span className="text-blue-600">DIY BAYS?</span>
+                  <span className="text-blue-800">DIY BAYS?</span>
                 </h2>
-                <blockquote className="border-l-8 border-blue-600 pl-6 mb-12 italic text-xl sm:text-2xl text-slate-900 font-serif font-medium">
+                <blockquote className="border-l-8 border-blue-800 pl-6 mb-12 italic text-xl sm:text-2xl text-slate-950 font-serif font-bold">
                   "There is a unique satisfaction in seeing your reflection in a hood you polished yourself."
                 </blockquote>
                 
@@ -173,12 +173,12 @@ export default function App() {
                     { title: "24/7 Availability", desc: "Rain or shine, day or night, we’re open when your schedule allows.", icon: Clock },
                   ].map((item, idx) => (
                     <div key={idx} className="flex gap-4">
-                      <div className="shrink-0 text-blue-600">
+                      <div className="shrink-0 text-blue-800">
                         <item.icon className="w-6 h-6" />
                       </div>
                       <div>
-                        <h4 className="font-bold text-slate-900 text-lg">{item.title}</h4>
-                        <p className="text-slate-800 font-medium leading-snug">{item.desc}</p>
+                        <h4 className="font-bold text-slate-950 text-lg">{item.title}</h4>
+                        <p className="text-slate-950 font-bold leading-snug">{item.desc}</p>
                       </div>
                     </div>
                   ))}
@@ -215,7 +215,7 @@ export default function App() {
               <h2 className="text-3xl sm:text-5xl font-black tracking-tight mb-6">
                 PRO-TIP: THE 5-STEP SHINE
               </h2>
-              <p className="text-blue-50 max-w-2xl mx-auto text-lg sm:text-xl font-medium">
+              <p className="text-white max-w-2xl mx-auto text-lg sm:text-xl font-bold">
                 Follow our engineered process for a showroom-ready finish in minutes.
               </p>
             </div>
@@ -231,7 +231,7 @@ export default function App() {
                 <div key={idx} className="relative p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 flex flex-col items-center text-center hover:bg-white/20 transition-colors">
                   <span className="text-5xl font-black text-blue-400/30 mb-4">{step.step}</span>
                   <h3 className="text-xl font-bold mb-3">{step.step === "05" ? "Secret Sauce" : step.title}</h3>
-                  <p className="text-blue-50 text-sm leading-relaxed font-medium">{step.desc}</p>
+                  <p className="text-white text-sm leading-relaxed font-bold">{step.desc}</p>
                 </div>
               ))}
             </div>
@@ -294,14 +294,14 @@ export default function App() {
                 />
                 <span className="text-3xl font-black tracking-tighter uppercase">Infinity</span>
               </div>
-              <p className="text-slate-300 leading-relaxed mb-8 font-medium">
+              <p className="text-white leading-relaxed mb-8 font-bold">
                 The ultimate DIY detailing experience in Glendale. Professional tools, personal precision.
               </p>
               <div className="flex gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center text-blue-500 shadow-inner">
+                <div className="w-12 h-12 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center text-blue-300 shadow-inner">
                   <Star className="w-6 h-6 fill-current" />
                 </div>
-                <div className="w-12 h-12 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center text-blue-500 shadow-inner">
+                <div className="w-12 h-12 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center text-blue-300 shadow-inner">
                   <Info className="w-6 h-6" />
                 </div>
               </div>
@@ -309,29 +309,29 @@ export default function App() {
             
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-12 sm:gap-16">
               <div>
-                <h5 className="font-black mb-6 text-blue-400 uppercase tracking-[0.2em] text-[10px]">Sections</h5>
-                <ul className="space-y-4 text-slate-300 text-sm font-bold">
-                  <li className="hover:text-blue-400 cursor-pointer transition-colors">Features</li>
-                  <li className="hover:text-blue-400 cursor-pointer transition-colors">Why DIY?</li>
-                  <li className="hover:text-blue-400 cursor-pointer transition-colors">Pro-Tips</li>
+                <h5 className="font-black mb-6 text-blue-300 uppercase tracking-[0.2em] text-[10px]">Sections</h5>
+                <ul className="space-y-4 text-white text-sm font-bold">
+                  <li className="hover:text-blue-300 cursor-pointer transition-colors">Features</li>
+                  <li className="hover:text-blue-300 cursor-pointer transition-colors">Why DIY?</li>
+                  <li className="hover:text-blue-300 cursor-pointer transition-colors">Pro-Tips</li>
                 </ul>
               </div>
               <div>
-                <h5 className="font-black mb-6 text-blue-400 uppercase tracking-[0.2em] text-[10px]">Location</h5>
-                <p className="text-slate-300 text-sm leading-relaxed font-bold">
+                <h5 className="font-black mb-6 text-blue-300 uppercase tracking-[0.2em] text-[10px]">Location</h5>
+                <p className="text-white text-sm leading-relaxed font-bold">
                   1050 S Cherry St<br />
                   Glendale, CO 80246<br />
-                  <span className="text-blue-400/80">Next to Infinity Park</span>
+                  <span className="text-blue-300">Next to Infinity Park</span>
                 </p>
               </div>
               <div className="col-span-2 sm:col-span-1">
-                <h5 className="font-black mb-6 text-blue-400 uppercase tracking-[0.2em] text-[10px]">Payments</h5>
-                <div className="flex items-center gap-3 text-slate-300 mb-4 font-bold">
-                  <CreditCard className="w-5 h-5 text-blue-400" />
+                <h5 className="font-black mb-6 text-blue-300 uppercase tracking-[0.2em] text-[10px]">Payments</h5>
+                <div className="flex items-center gap-3 text-white mb-4 font-bold">
+                  <CreditCard className="w-5 h-5 text-blue-300" />
                   <span className="text-sm">All Cards Accepted</span>
                 </div>
-                <div className="flex items-center gap-3 text-slate-300 font-bold">
-                  <Languages className="w-5 h-5 text-blue-400" />
+                <div className="flex items-center gap-3 text-white font-bold">
+                  <Languages className="w-5 h-5 text-blue-300" />
                   <span className="text-sm">¡Se habla español!</span>
                 </div>
               </div>
