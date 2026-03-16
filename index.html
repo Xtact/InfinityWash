@@ -1,13 +1,213 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Google AI Studio App</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity Car Wash | Glendale, CO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-black { font-weight: 900; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="min-h-screen bg-white text-slate-950">
 
+    <!-- Top Banner -->
+    <div class="bg-blue-600 text-white py-2 px-4 text-center text-sm font-bold">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-center gap-x-8 gap-y-1">
+            <span class="flex items-center gap-1.5">
+                <i data-lucide="credit-card" class="w-4 h-4"></i> We accept all credit cards
+            </span>
+            <span class="flex items-center gap-1.5">
+                <i data-lucide="languages" class="w-4 h-4"></i> ¡Se habla español!
+            </span>
+            <span class="hidden sm:inline opacity-75">|</span>
+            <span class="flex items-center gap-1.5">
+                <i data-lucide="zap" class="w-4 h-4"></i> Upgraded Equipment = Improved Wash Quality
+            </span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white border-b border-slate-100 shadow-sm">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/d/1WX6pYFFZnW2r2qrNnnN5zgFZ9jVxszhj" alt="Logo" class="h-12 w-12 rounded-lg object-contain bg-white">
+                <div class="flex flex-col">
+                    <span class="text-xl font-black tracking-tighter text-slate-900 uppercase leading-none">Infinity</span>
+                    <span class="text-xs font-bold tracking-[0.2em] text-blue-600 uppercase leading-none mt-1">Car Wash</span>
+                    <div class="flex flex-col mt-1 text-[10px] font-bold text-slate-900 leading-tight">
+                        <span>1050 S Cherry St, Glendale, CO</span>
+                        <span>Located next to Infinity Park</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-bold text-slate-950 uppercase tracking-wider">
+                <a href="#features" class="hover:text-blue-600">Features</a>
+                <a href="#why-diy" class="hover:text-blue-600">Why DIY?</a>
+                <a href="#pro-tips" class="hover:text-blue-600">Pro-Tips</a>
+                <div class="flex items-center gap-1.5 text-blue-800">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i> Glendale, CO
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden bg-slate-950 py-20 sm:py-32 min-h-[80vh] flex items-center">
+            <div class="absolute inset-0 z-0 opacity-70">
+                <img src="https://lh3.googleusercontent.com/d/126aTA-B0Gj_zB8BB_tEdYuX95BgOvEQm" alt="Hero" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/40 to-transparent"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="max-w-3xl">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-blue-600 text-white text-xs font-bold uppercase tracking-widest mb-6 shadow-lg">Rugby Town USA's Premier Wash</span>
+                    <h1 class="text-4xl sm:text-7xl font-black text-white tracking-tight leading-[1.1] mb-8">THE ULTIMATE <br><span class="text-blue-400">DIY DETAIL</span></h1>
+                    <p class="text-lg sm:text-xl text-white leading-relaxed mb-10 max-w-2xl font-bold">Experience the perfect blend of professional-grade cleaning power and the personal touch that only you can provide. Our self-serve bays are designed for the enthusiast who believes that if you want it done right, you do it yourself.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section id="features" class="py-20 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-16 items-center mb-20">
+                    <div class="lg:w-1/2">
+                        <h2 class="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 mb-6 leading-tight">HIGH-PERFORMANCE <br><span class="text-blue-800">CLEANING POWER</span></h2>
+                        <p class="text-slate-950 text-lg sm:text-xl leading-relaxed font-bold">Our bays aren't just a hose and a bucket. We’ve engineered a multi-stage cleaning system to tackle everything from road grime to brake dust.</p>
+                    </div>
+                    <div class="lg:w-1/2 w-full">
+                        <div class="relative aspect-[16/10] rounded-[32px] overflow-hidden shadow-2xl border-4 border-white">
+                            <img src="https://lh3.googleusercontent.com/d/126aTA-B0Gj_zB8BB_tEdYuX95BgOvEQm" alt="Detail" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm">
+                        <div class="w-12 h-12 rounded-2xl bg-blue-600 flex items-center justify-center text-white mb-6"><i data-lucide="zap" class="w-6 h-6"></i></div>
+                        <h3 class="text-xl font-bold mb-3 text-slate-950">High-Pressure Rinse</h3>
+                        <p class="text-slate-950 leading-relaxed font-bold">Commercial-grade pressure to strip away loose dirt and debris without breaking a sweat.</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm">
+                        <div class="w-12 h-12 rounded-2xl bg-blue-600 flex items-center justify-center text-white mb-6"><i data-lucide="droplets" class="w-6 h-6"></i></div>
+                        <h3 class="text-xl font-bold mb-3 text-slate-950">Active Pre-Soak</h3>
+                        <p class="text-slate-950 leading-relaxed font-bold">A specialized formula that penetrates and lifts stubborn grime before you even touch the paint.</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm">
+                        <div class="w-12 h-12 rounded-2xl bg-blue-600 flex items-center justify-center text-white mb-6"><i data-lucide="star" class="w-6 h-6"></i></div>
+                        <h3 class="text-xl font-bold mb-3 text-slate-950">Foaming Bubble Brush</h3>
+                        <p class="text-slate-950 leading-relaxed font-bold">Thick, lubricating suds paired with soft-tipped bristles to safely scrub away road film.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why DIY -->
+        <section id="why-diy" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="flex-1">
+                        <h2 class="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 mb-8 leading-tight">WHY CHOOSE <br><span class="text-blue-800">DIY BAYS?</span></h2>
+                        <blockquote class="border-l-8 border-blue-800 pl-6 mb-12 italic text-xl sm:text-2xl text-slate-950 font-bold">"There is a unique satisfaction in seeing your reflection in a hood you polished yourself."</blockquote>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                            <div class="flex gap-4">
+                                <i data-lucide="check-circle-2" class="w-6 h-6 text-blue-800 shrink-0"></i>
+                                <div><h4 class="font-bold text-slate-950 text-lg">Precision Control</h4><p class="text-slate-950 font-bold">Spend extra time on the wheels or the roof.</p></div>
+                            </div>
+                            <div class="flex gap-4">
+                                <i data-lucide="clock" class="w-6 h-6 text-blue-800 shrink-0"></i>
+                                <div><h4 class="font-bold text-slate-950 text-lg">24/7 Access</h4><p class="text-slate-950 font-bold">Open day or night, rain or shine.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-1 w-full">
+                        <div class="relative aspect-video rounded-[40px] overflow-hidden shadow-2xl border-8 border-slate-50">
+                            <img src="https://lh3.googleusercontent.com/d/1iXmt7aW_WYF1gktkIJFzYIfb9KLpXXyK" alt="Brush" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pro Tips -->
+        <section id="pro-tips" class="py-24 bg-slate-900 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-5xl font-black tracking-tight mb-6">PRO-TIP: THE 5-STEP SHINE</h2>
+                <p class="text-white max-w-2xl mx-auto text-lg sm:text-xl font-bold mb-16">Follow our engineered process for a showroom-ready finish.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                    <div class="p-8 rounded-3xl bg-white/10 border border-white/20">
+                        <span class="text-5xl font-black text-blue-400/30 mb-4 block">01</span>
+                        <h3 class="text-xl font-bold mb-3">Start Low</h3>
+                        <p class="text-white text-sm font-bold">Apply Tire & Engine cleaner to the wheels first.</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white/10 border border-white/20">
+                        <span class="text-5xl font-black text-blue-400/30 mb-4 block">02</span>
+                        <h3 class="text-xl font-bold mb-3">Top-Down</h3>
+                        <p class="text-white text-sm font-bold">Always rinse from the roof down.</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white/10 border border-white/20">
+                        <span class="text-5xl font-black text-blue-400/30 mb-4 block">03</span>
+                        <h3 class="text-xl font-bold mb-3">Soap Cycle</h3>
+                        <p class="text-white text-sm font-bold">Use High-Pressure Soap to loosen grime.</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white/10 border border-white/20">
+                        <span class="text-5xl font-black text-blue-400/30 mb-4 block">04</span>
+                        <h3 class="text-xl font-bold mb-3">Protect</h3>
+                        <p class="text-white text-sm font-bold">Apply Wax to bead water and repel dust.</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white/10 border border-white/20">
+                        <span class="text-5xl font-black text-blue-400/30 mb-4 block">05</span>
+                        <h3 class="text-xl font-bold mb-3">Secret Sauce</h3>
+                        <p class="text-white text-sm font-bold">Spot-Free Rinse for a streak-free exit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location -->
+        <section class="py-24 bg-white text-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 mb-12">FIND US IN GLENDALE</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200 text-center">
+                        <i data-lucide="map-pin" class="w-10 h-10 text-blue-600 mx-auto mb-4"></i>
+                        <h4 class="font-bold text-xl">1050 S Cherry St</h4>
+                        <p class="text-slate-950 font-bold">Glendale, CO 80246</p>
+                        <p class="text-blue-800 font-bold">Next to Infinity Park</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200 text-center">
+                        <i data-lucide="clock" class="w-10 h-10 text-blue-600 mx-auto mb-4"></i>
+                        <h4 class="font-bold text-xl">Open 24/7</h4>
+                        <p class="text-slate-950 font-bold">Day or night, rain or shine.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-950 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-12">
+                <div>
+                    <div class="flex items-center justify-center md:justify-start gap-3 mb-6">
+                        <img src="https://lh3.googleusercontent.com/d/1WX6pYFFZnW2r2qrNnnN5zgFZ9jVxszhj" alt="Logo" class="h-10 w-10 bg-white rounded p-1">
+                        <span class="text-2xl font-black uppercase tracking-tighter">Infinity</span>
+                    </div>
+                    <p class="text-white font-bold max-w-xs">Professional tools, personal precision. The ultimate DIY car wash.</p>
+                </div>
+                <div class="text-white font-bold">
+                    <p>© 2026 Infinity Car Wash. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
